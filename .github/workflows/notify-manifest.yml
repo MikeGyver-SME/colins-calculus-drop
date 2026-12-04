@@ -12,4 +12,4 @@ jobs:
         run: |
           EPISODE=$(python3 -c "import json; print(json.load(open('manifest.json'))['episode'])")
           DATE=$(python3 -c "import json; print(json.load(open('manifest.json'))['date'])")
-          curl -s -H "Title: Colin's Calculus - Episode $EPISODE manifest is live" -d "Episode $EPISODE ($DATE) pushed to colins-calculus-drop. The watcher will pick it up within 15 minutes." https://ntfy.sh/kj5ses-calculus-manifest || echo "ntfy ping failed (best effort only)"
+          curl -s -H "Title: Colin's Calculus - Episode $EPISODE manifest is live" -H "Priority: 5" -d "Episode $EPISODE ($DATE) pushed to colins-calculus-drop. The watcher will pick it up within 15 minutes." https://ntfy.sh/kj5ses-calculus-manifest || echo "ntfy ping failed (best effort only)"
