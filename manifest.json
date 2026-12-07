@@ -1,34 +1,34 @@
 {
   "feed": "colins-calculus",
-  "episode": 29,
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T23:43:25.634803+00:00",
+  "episode": 30,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T22:58:21.203483+00:00",
   "remote_dir": "/public_html/colins-calculus",
   "live_feed": "https://mikegyver-studio.si/colins-calculus/lessons.json",
   "files": [
     {
       "role": "video",
-      "name": "calculus-lab-2026-12-06.mp4",
-      "size": 16078122,
-      "sha256": "d9cd7cbbe9082ca1addabf8e10c0c50bb03b81afd61c53e9550b176cf8a4b64a",
-      "url": "https://muse.ai/files/1309708782227561/1810896406867737/zyhcv4q6063i3rgr0cbkd22q/calculus-lab-2026-12-06.mp4",
-      "expires_at": "2026-12-08T23:43:16+00:00"
+      "name": "calculus-lab-2026-12-07.mp4",
+      "size": 23300355,
+      "sha256": "5d7fe20061393fea6e328557d15cc734d27400335ff9aa3eef6597dd32e90dd3",
+      "url": "https://muse.ai/files/1309708782227561/1851691889469717/nemqbfl4cxz82qs4z8ntxl8k/calculus-lab-2026-12-07.mp4",
+      "expires_at": "2026-12-09T22:58:04+00:00"
     },
     {
       "role": "audio",
-      "name": "audio-2026-12-06.mp3",
-      "size": 1155917,
-      "sha256": "139fe1d54985a53dc7b43ba22e2a720b3ba4fecb43381e525b3126aefc3398e6",
-      "url": "https://muse.ai/files/1309708782227561/1176745871461701/k5dl0r0wd3tqbk3kvuwggh8a/audio-2026-12-06.mp3",
-      "expires_at": "2026-12-08T23:43:22+00:00"
+      "name": "audio-2026-12-07.mp3",
+      "size": 504557,
+      "sha256": "f24e2a04300523b8283b86dc2a5bda535683c8358771c1da214528a935a8e709",
+      "url": "https://muse.ai/files/1309708782227561/2112400256147650/jltyqibbxnpjtdixkham46c9/audio-2026-12-07.mp3",
+      "expires_at": "2026-12-09T22:58:14+00:00"
     },
     {
       "role": "lessons",
       "name": "lessons.json",
-      "size": 35238,
-      "sha256": "160188e5d188f0adfaadd380e3aeb0ba80cf0622178c88d7204cd66b28aa6682",
-      "url": "https://muse.ai/files/1309708782227561/3046338985743173/0y04prrnmvevvd0jmnprhmvw/lessons.json",
-      "expires_at": "2026-12-08T23:43:26+00:00"
+      "size": 36424,
+      "sha256": "240b9f33869292c56ab9669919ad5fab3d1f01f41d2c4a3e03bf9c7cface8640",
+      "url": "https://muse.ai/files/1309708782227561/1300069432502068/o8hsr3qlq9b7ow44temz4z1g/lessons.json",
+      "expires_at": "2026-12-09T22:58:21+00:00"
     }
   ]
 }
