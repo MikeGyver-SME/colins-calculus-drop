@@ -2,33 +2,33 @@
   "feed": "colins-calculus",
   "episode": 51,
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T22:58:36.640148+00:00",
+  "generated_at": "2026-12-29T00:05:03.349722+00:00",
   "remote_dir": "/public_html/colins-calculus",
   "live_feed": "https://mikegyver-studio.si/colins-calculus/lessons.json",
   "files": [
     {
       "role": "video",
       "name": "calculus-lab-2026-12-28.mp4",
-      "size": 16665336,
-      "sha256": "d03196c7407b44683e92107bb1ad60d2075d20c6153cf4743076e90374b04bd3",
-      "url": "https://muse.ai/files/1309708782227561/1180129444812133/8ghewj8tscw4uhzlg89cneka/calculus-lab-2026-12-28.mp4",
-      "expires_at": "2026-12-30T22:58:27+00:00"
+      "size": 18417343,
+      "sha256": "bbca317c12c33c5b0709fc9b8e339572bd5471e2ee971d4f7a466b399adabeec",
+      "url": "https://muse.ai/files/1309708782227561/1907968177023962/gtw9plbs27om487i8j3qy2rt/calculus-lab-2026-12-28.mp4",
+      "expires_at": "2026-12-31T00:04:55+00:00"
     },
     {
       "role": "audio",
       "name": "audio-2026-12-28.mp3",
       "size": 1125711,
       "sha256": "c9cb378f37c99dd33ecf84a7fde4e4974d47fd43b0996be5b9bfb3dff76ccbc1",
-      "url": "https://muse.ai/files/1309708782227561/1866608847794805/abgoajhl2bq2omkix6zc8o8c/audio-2026-12-28.mp3",
-      "expires_at": "2026-12-30T22:58:32+00:00"
+      "url": "https://muse.ai/files/1309708782227561/1738997204415286/q71jq1ek37iqn4scnrhcn6pp/audio-2026-12-28.mp3",
+      "expires_at": "2026-12-31T00:05:00+00:00"
     },
     {
       "role": "lessons",
       "name": "lessons.json",
       "size": 61973,
       "sha256": "ef5528844472666ce3295a513daccd50dadba6294a5f973ad1c3979df73b1781",
-      "url": "https://muse.ai/files/1309708782227561/1159088483637654/diykraunljnwl7cqlgxn9urs/lessons.json",
-      "expires_at": "2026-12-30T22:58:37+00:00"
+      "url": "https://muse.ai/files/1309708782227561/1476809427953520/1xe83chmn6nflluz5w6q92f1/lessons.json",
+      "expires_at": "2026-12-31T00:05:04+00:00"
     }
   ]
 }
